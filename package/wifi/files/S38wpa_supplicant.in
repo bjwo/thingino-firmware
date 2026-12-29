@@ -73,7 +73,7 @@ determine_mode() {
 	PIDFILE="/run/$DAEMON_SHORT.$IFACE.pid"
 	DAEMON_ARGS="-i $IFACE -P $PIDFILE -B"
 	case "$WLAN_MODULE_NAME" in
-		atbm6441* | atbm6461*)
+		atbm6441* | atbm6461* | 8821cu*)
 			DAEMON_ARGS="-D wext $DAEMON_ARGS"
 			;;
 	esac

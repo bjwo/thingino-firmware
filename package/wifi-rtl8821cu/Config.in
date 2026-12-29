@@ -1,0 +1,8 @@
+config BR2_PACKAGE_WIFI_RTL8821CU
+	bool "Realtek RTL8811CU / RTL8821CU (prebuilt stock module)"
+	select BR2_LINUX_KERNEL
+	help
+	  Realtek RTL8811CU / RTL8821CU USB Wi-Fi driver, shipped as the
+	  prebuilt 8821cu.ko extracted from the Victure PC650 stock firmware.
+	  The module was built against Linux 3.10.14__isvp_turkey_1.0__
+	  (PREEMPT) and is WEXT-only (no cfg80211).
