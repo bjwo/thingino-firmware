@@ -1,0 +1,13 @@
+diff --git a/driver/hal/rtl8821c/rtl8821c_mac.c b/driver/hal/rtl8821c/rtl8821c_mac.c
+index f21fe10..2de4da8 100755
+--- a/driver/hal/rtl8821c/rtl8821c_mac.c
++++ b/driver/hal/rtl8821c/rtl8821c_mac.c
+@@ -19,7 +19,7 @@
+ #include "../hal_halmac.h"	/* Register Definition and etc. */
+ 
+ #ifdef CONFIG_XMIT_ACK
+-inline u8 rtl8821c_set_mgnt_xmit_ack(_adapter *adapter)
++u8 rtl8821c_set_mgnt_xmit_ack(_adapter *adapter)
+ {
+ 	int err;
+ 

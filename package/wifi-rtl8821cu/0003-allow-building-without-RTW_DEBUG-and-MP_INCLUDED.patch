@@ -1,0 +1,39 @@
+diff --git a/driver/core/rtw_recv.c b/driver/core/rtw_recv.c
+index ec548bd..9431a9e 100755
+--- a/driver/core/rtw_recv.c
++++ b/driver/core/rtw_recv.c
+@@ -4810,6 +4810,7 @@ void rx_query_phy_status(
+ 				rx_process_phy_info(padapter, precvframe);
+ 			}
+ 		} else {
++#ifdef CONFIG_MP_INCLUDED
+ 			if (padapter->mppriv.brx_filter_beacon == _TRUE) {
+ 				if (pkt_info.is_packet_beacon) {
+ 					RTW_INFO("in MP Rx is_packet_beacon\n");
+@@ -4822,6 +4823,7 @@ void rx_query_phy_status(
+ 						precvframe->u.hdr.psta = psta;
+ 					rx_process_phy_info(padapter, precvframe);
+ 			}
++#endif
+ 		}
+ 	}
+ 
+diff --git a/driver/include/rtw_debug.h b/driver/include/rtw_debug.h
+index 479620a..7003d1c 100755
+--- a/driver/include/rtw_debug.h
++++ b/driver/include/rtw_debug.h
+@@ -98,12 +98,12 @@ extern void rtl871x_cedbg(const char *fmt, ...);
+ void RTW_BUF_DUMP_SEL(uint _loglevel, void *sel, u8 *_titlestring,
+ 								bool _idx_show, const u8 *_hexdata, int _hexdatalen);
+ 
+-#ifdef CONFIG_RTW_DEBUG
+-
+ #ifndef _OS_INTFS_C_
+ extern uint rtw_drv_log_level;
+ #endif
+ 
++#ifdef CONFIG_RTW_DEBUG
++
+ #if defined(_dbgdump)
+ 
+ /* with driver-defined prefix */

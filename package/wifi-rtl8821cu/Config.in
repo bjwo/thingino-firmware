@@ -1,0 +1,9 @@
+config BR2_PACKAGE_WIFI_RTL8821CU
+	bool "Realtek RTL8811CU / RTL8821CU"
+	select BR2_LINUX_KERNEL
+	select BR2_PACKAGE_THINGINO_KOPT_DWC2
+	select BR2_PACKAGE_THINGINO_KOPT_DWC2_WIFI_ONLY
+	help
+	  Realtek RTL8811CU / RTL8821CU USB Wi-Fi driver (v5.4.1),
+	  built from source against the Thingino kernel with cfg80211
+	  (nl80211) support.
