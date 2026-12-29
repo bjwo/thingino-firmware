@@ -415,7 +415,7 @@ Victure
 
 ### Victure PC650
 
-- [T21N, JXF23, ETH, RTL8821CU](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-victure_pc650_t21n_jxf23_eth+rtl8821cu.bin)
+- [T21N, JXF23, ETH, RTL8821CU](https://github.com/bjwo/thingino-firmware/releases/latest/download/thingino-victure_pc650_t21n_jxf23_eth+rtl8821cu.bin)
 
 
 Wanjiaan
