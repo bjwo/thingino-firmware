@@ -413,6 +413,10 @@ Victure
 
 - [T21N, JXF23, ETH, RTL8188FTV](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-victure_pc420_t21n_jxf23_eth+rtl8188ftv.bin)
 
+### Victure PC650
+
+- [T21N, JXF23, ETH, RTL8821CU](https://github.com/themactep/thingino-firmware/releases/latest/download/thingino-victure_pc650_t21n_jxf23_eth+rtl8821cu.bin)
+
 
 Wanjiaan
 --------
